@@ -205,6 +205,13 @@ nav a:hover,
   line-height: 1.55;
   font-weight: 500;
 }
+.employment-date {
+  display: inline-block;
+  margin-top: 2px;
+  color: var(--subtle);
+  font-size: 12px;
+  font-weight: 400;
+}
 .status-dot {
   display: inline-block;
   width: 7px;
@@ -331,6 +338,21 @@ h4 {
 .project li::marker {
   color: var(--detail);
 }
+.project-result {
+  padding: 15px 0 0;
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.project-result p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.project .engineering-evidence {
+  margin-top: 10px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 550;
+}
 .case-note {
   border-left: 2px solid var(--case-border);
   padding-left: 18px;
@@ -354,12 +376,6 @@ h4 {
   content: "·";
   color: var(--tech-separator);
   margin-right: 13px;
-}
-.two-column-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 35px;
-  margin-top: 18px !important;
 }
 .compact-project {
   padding-bottom: 26px;
@@ -498,8 +514,7 @@ dd {
     align-items: flex-start;
     gap: 6px;
   }
-  .project-detail-grid,
-  .two-column-list {
+  .project-detail-grid {
     grid-template-columns: 1fr;
     gap: 15px;
   }

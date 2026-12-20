@@ -1,0 +1,54 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,margin=1.65cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,Ligatures=NoCommon]
+\usepackage{xcolor,enumitem,hyperref}
+\definecolor{sectionblue}{HTML}{29465E}
+\hypersetup{colorlinks=true,urlcolor=sectionblue,pdftitle={Juan Ignacio Marta Fernandez - Full-Stack Developer},pdfauthor={Juan Ignacio Marta Fernandez}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\pagestyle{empty}
+\setlist[itemize]{leftmargin=1.15em,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\newcommand{\cvsection}[1]{\par\vspace{7pt}{\large\bfseries\color{sectionblue}#1}\par\vspace{2pt}{\color{sectionblue}\hrule height 0.55pt}\vspace{4pt}}
+\newcommand{\entry}[2]{\textbf{#1}\hfill{\small #2}\par}
+\newcommand{\stack}[1]{{\small\color{black!65}#1}\par}
+\begin{document}
+\raggedright
+{\LARGE\bfseries JUAN IGNACIO MARTA FERNANDEZ}\par
+{\large Full-Stack Developer | Odoo ERP \& Business Systems}\par
+\vspace{3pt}
+{\small Buenos Aires, Argentina \quad | \quad \href{mailto:juanmarta20072@gmail.com}{juanmarta20072@gmail.com} \quad | \quad \href{https://juanmarta.dev}{juanmarta.dev}\par
+\href{https://github.com/JuanMarta}{GitHub: JuanMarta} \quad | \quad \href{https://www.linkedin.com/in/juan-ignacio-marta-fern\%C3\%A1ndez-a54a152a2/}{LinkedIn: Juan Ignacio Marta Fernandez}\par}
+\cvsection{Profile}
+Full-stack developer at Elevadores MEGA, specializing in internal business systems, Odoo ERP customization, and reliable backend integrations. I build applications from requirements through deployment, combining business workflow design with PostgreSQL, REST APIs and automated testing. Currently studying Systems Engineering at Universidad ORT Uruguay.
+\cvsection{Professional Experience}
+\entry{Elevadores MEGA -- Full-Stack Developer}{Apr 2026 -- Present}
+\begin{itemize}
+\item Built a maintenance management platform from end to end, unifying map-based planning, territory management, scheduling, technician coordination, dispatch and operational follow-up.
+\item Designed route and duration estimation workflows, saved routes and sharing, historical maintenance reporting, auditable records and exports using Node.js, Express and PostgreSQL.
+\item Developed resilient API synchronization and reconciliation with idempotent event handling, persistent checkpoints, resumable backfills and version-aware updates; the maintenance repository contains 299 automated test scripts.
+\item Developed and customized Odoo 18 modules, extending native models, XML views, permissions and approvals. Integrated employee transport expenses with native Expenses, including imports, attachments and historical records; the addon includes 54 automated test methods.
+\item Maintained application delivery through Docker, GitHub Actions, database integration testing and deployment verification; improved the corporate website's responsive layout, accessibility and PWA behavior.
+\end{itemize}
+\cvsection{Selected Technical Projects}
+\entry{Event ingestion and audit platform}{2026}
+\stack{Python \textperiodcentered{} FastAPI \textperiodcentered{} PostgreSQL \textperiodcentered{} REST APIs}
+\begin{itemize}
+\item Built a web-based audit console to ingest, validate, deduplicate and retain event history, providing searchable timelines, real-time updates, alerts, exports and rejected-event recovery.
+\item Maintained backwards-compatible payload contracts and deterministic identifiers; the repository contains 18 Python test modules covering ingestion, filtering, exports and operational behavior.
+\end{itemize}
+\entry{News-driven financial data research}{2026 -- Present}
+\stack{Python \textperiodcentered{} PostgreSQL \textperiodcentered{} Alpaca API \textperiodcentered{} LLMs}
+\begin{itemize}
+\item Built a research platform for evaluating news events against US equities, integrating market and news data and modeling point-in-time availability to reduce look-ahead bias.
+\item Developed benchmark-adjusted returns and reproducible datasets, with structured LLM extraction and 242 Python test files in the research repository spanning unit, integration and contract testing.
+\end{itemize}
+\cvsection{Education}
+\entry{Universidad ORT Uruguay}{2024 -- Present}
+Systems Engineering -- university studies in progress
+\cvsection{Technical Skills}
+\textbf{Languages:} Python, JavaScript, TypeScript, SQL \\
+\textbf{Backend \& ERP:} Node.js, Express, FastAPI, REST APIs, Odoo, ORM, XML \\
+\textbf{Data \& reliability:} PostgreSQL, JSON/JSONB, relational modeling, transactions, webhooks, data synchronization, testing \\
+\textbf{Tools:} Linux, Docker, Git, GitHub Actions, SSH; LLM-based structured extraction
+\end{document}
