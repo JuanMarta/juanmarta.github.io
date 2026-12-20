@@ -18,8 +18,8 @@
     <header class="site-header container" id="top">
       <a class="brand" href="#top">juan marta<span>.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#work">Work</a><a href="#expertise">Expertise</a
-        ><a href="#contact">Contact</a>
+        <a href="#work">Work</a><a href="demos.html">Demos</a
+        ><a href="#expertise">Expertise</a><a href="#contact">Contact</a>
       </nav>
       <button class="theme-toggle" type="button" hidden>
         <span class="theme-icon" aria-hidden="true"></span>
@@ -57,6 +57,9 @@
               rel="noopener noreferrer"
               >LinkedIn <span aria-hidden="true">↗</span></a
             >
+            <a href="Juan-Marta-CV.pdf" download
+              >Download CV <span aria-hidden="true">↓</span></a
+            >
           </div>
         </div>
         <aside class="profile-note" aria-label="Current work and availability">
@@ -67,6 +70,12 @@
           <div>
             <span class="meta-label">Focus</span>
             <p>Business applications<br />Odoo ERP &amp; integrations</p>
+          </div>
+          <div>
+            <span class="meta-label">Education</span>
+            <p>
+              Systems Engineering<br />Universidad ORT Uruguay · 2024–present
+            </p>
           </div>
           <div>
             <span class="meta-label">Availability</span>
@@ -169,6 +178,9 @@
             <span>Node.js</span><span>Express</span><span>PostgreSQL</span
             ><span>JavaScript</span><span>Leaflet</span><span>Docker</span>
           </p>
+          <a class="project-demo-link" href="demos.html#routes"
+            >Try the route planning demo <span aria-hidden="true">↗</span></a
+          >
         </article>
         <article class="project" aria-labelledby="erp-title">
           <div class="project-heading">
@@ -223,6 +235,9 @@
             <span>Odoo 18</span><span>Python</span><span>ORM</span
             ><span>XML</span><span>PostgreSQL</span>
           </p>
+          <a class="project-demo-link" href="demos.html#expenses"
+            >Try the ERP approval demo <span aria-hidden="true">↗</span></a
+          >
         </article>
         <article class="project" aria-labelledby="integration-title">
           <div class="project-heading">
@@ -258,6 +273,10 @@
             <span>REST APIs</span><span>PostgreSQL</span><span>Node.js</span
             ><span>Transactions</span><span>CI/CD</span>
           </p>
+          <a class="project-demo-link" href="demos.html#sync"
+            >Try the data synchronization demo
+            <span aria-hidden="true">↗</span></a
+          >
         </article>
         <article class="project compact-project" aria-labelledby="web-title">
           <div class="project-heading">
@@ -283,6 +302,56 @@
           code and company data are kept private.
         </p>
       </section>
+      <section
+        id="additional-projects"
+        class="section"
+        aria-labelledby="additional-title"
+      >
+        <div class="section-heading">
+          <h2 id="additional-title">Other technical projects</h2>
+        </div>
+        <article class="project compact-project" aria-labelledby="audit-title">
+          <div class="project-heading">
+            <div>
+              <p class="project-type">Backend &amp; event processing</p>
+              <h3 id="audit-title">Log and audit platform</h3>
+            </div>
+            <span class="project-role">2026</span>
+          </div>
+          <p>
+            Developed an event ingestion and validation platform with Python and
+            FastAPI. My work covered normalized timestamps, deterministic
+            identifiers, payload compatibility, controlled error handling and
+            contract testing.
+          </p>
+          <p class="tech">
+            <span>Python</span><span>FastAPI</span><span>REST APIs</span
+            ><span>Testing</span>
+          </p>
+        </article>
+        <article
+          class="project compact-project"
+          aria-labelledby="research-title"
+        >
+          <div class="project-heading">
+            <div>
+              <p class="project-type">Data research</p>
+              <h3 id="research-title">News-driven financial research</h3>
+            </div>
+            <span class="project-role">2026 – Present</span>
+          </div>
+          <p>
+            Built a research platform to study the relationship between
+            financial news and US equities. Integrated market data, modeled
+            event availability and benchmark-adjusted returns, and used LLMs for
+            structured extraction and reproducible datasets.
+          </p>
+          <p class="tech">
+            <span>Python</span><span>PostgreSQL</span><span>Alpaca API</span
+            ><span>LLMs</span>
+          </p>
+        </article>
+      </section>
       <section id="expertise" class="section" aria-labelledby="expertise-title">
         <div class="section-heading">
           <h2 id="expertise-title">Technical expertise</h2>
@@ -291,8 +360,8 @@
           <div>
             <dt>Full-stack development</dt>
             <dd>
-              TypeScript, JavaScript, Node.js, Express, Python, HTML, CSS, REST
-              APIs
+              TypeScript, JavaScript, Node.js, Express, Python, FastAPI, HTML,
+              CSS, REST APIs
             </dd>
           </div>
           <div>

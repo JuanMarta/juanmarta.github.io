@@ -364,6 +364,15 @@ h4 {
 .compact-project {
   padding-bottom: 26px;
 }
+.project-demo-link {
+  display: inline-block;
+  margin-top: 17px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .work-note {
   color: var(--subtle);
   font-size: 12px;
